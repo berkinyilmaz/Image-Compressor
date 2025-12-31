@@ -1,17 +1,60 @@
-# React + Vite
+# Image Compressor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Minimal web app to compress images instantly.
 
-Currently, two official plugins are available:
+No signup.  
+No API.  
+Just clean compression.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉 https://image-compressor-zeta-drab.vercel.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Image-Compressor
+## ✨ Features
+
+- Compress images to **WebP / JPG / PNG**
+- Import **HEIC** photos from iPhone (auto converts to JPG for processing)
+- Before/After **compare slider**
+- Optional resize with **lock ratio**
+- Drag & drop support
+- Download compressed images instantly
+- No authentication
+- No ads
+- No watermarks
+
+---
+
+## 🧠 Tech Stack
+
+- React + Vite
+- Client-side Canvas API
+- heic2any (HEIC → JPG)
+- Vanilla CSS (Apple-inspired UI)
+- Vercel (static deploy)
+
+---
+
+## 🖥️ How It Works
+
+1. Upload an image (or drag & drop)
+2. Everything is processed fully in the browser
+3. Pick output format + quality (and resize if needed)
+4. Compress and compare results instantly
+5. Download the compressed image
+
+> HEIC images are supported **as input only** (converted to JPG in-browser).
+
+---
+
+## 🔒 Privacy
+
+All processing happens **locally in your browser**.  
+No images are uploaded to a server.
+
+---
+
+Built by **@berkindev** as part of **30 Days – 30 Web Apps**.
